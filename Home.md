@@ -1,1 +1,1 @@
-Welcome to the do.open wiki!
+Welcome to the [do.open](https://vk.com/do.open) wiki!
